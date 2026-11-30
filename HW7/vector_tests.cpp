@@ -3,7 +3,7 @@
 
 
 // Создание контейнера
-TEST(VectorCreation, EmptyVector) {
+TEST(Vector, CreateEmptyVector) {
     std::vector<int> vec;
 
     EXPECT_TRUE(vec.empty());
@@ -11,7 +11,7 @@ TEST(VectorCreation, EmptyVector) {
     EXPECT_EQ(vec.capacity(), 0u);
 }
 
-TEST(VectorCreation, ZeroInitElements) {
+TEST(Vector, CreateZeroInitElements) {
     std::vector<int> vec(5);
 
     EXPECT_EQ(vec.size(), 5u);
@@ -20,7 +20,7 @@ TEST(VectorCreation, ZeroInitElements) {
     }
 }
 
-TEST(VectorCreation, NoZeroInitElements1) {
+TEST(Vector, CreateNoZeroInitElements1) {
     std::vector<int> vec(3, 7);
 
     EXPECT_EQ(vec.size(), 3u);
@@ -29,7 +29,7 @@ TEST(VectorCreation, NoZeroInitElements1) {
     }
 }
 
-TEST(VectorCreation, NoZeroInitElements2) {
+TEST(Vector, CreateNoZeroInitElements2) {
     std::vector<int> vec{1, 2, 3};
 
     EXPECT_EQ(vec.size(), 3u);
@@ -38,7 +38,7 @@ TEST(VectorCreation, NoZeroInitElements2) {
     EXPECT_EQ(vec[2], 3);
 }
 
-TEST(VectorCreation, UseCopyConstructor) {
+TEST(Vector, UseCopyConstructor) {
     std::vector<int> original{1, 2, 3};
 
     std::vector<int> copy(original);
@@ -50,7 +50,7 @@ TEST(VectorCreation, UseCopyConstructor) {
 
 
 // Вставка элементов в конец
-TEST(VectorInsertBack, PushBack1) {
+TEST(Vector, PushBack1) {
     std::vector<int> vec{1, 2};
 
     vec.push_back(3);
@@ -60,7 +60,7 @@ TEST(VectorInsertBack, PushBack1) {
     EXPECT_EQ(vec[2], 3);
 }
 
-TEST(VectorInsertBack, PushBack2) {
+TEST(Vector, PushBack2) {
     std::vector<int> vec;
     for (int i = 1; i <= 5; ++i) {
         vec.push_back(i);
@@ -72,7 +72,7 @@ TEST(VectorInsertBack, PushBack2) {
     }
 }
 
-TEST(VectorInsertBack, CheckCapacity) {
+TEST(Vector, CheckCapacity) {
     std::vector<int> vec;
 
     vec.push_back(1);
@@ -89,7 +89,7 @@ TEST(VectorInsertBack, CheckCapacity) {
 
 
 // Вставка элементов в начало
-TEST(VectorInsertFront, Insert1) {
+TEST(Vector, InsertFront1) {
     std::vector<int> vec{2, 3};
 
     vec.insert(vec.begin(), 1);
@@ -101,7 +101,7 @@ TEST(VectorInsertFront, Insert1) {
     EXPECT_EQ(vec[2], 3);
 }
 
-TEST(VectorInsertFront, Insert2) {
+TEST(Vector, InsertFront2) {
     std::vector<int> vec;
 
     vec.insert(vec.begin(), 3);
@@ -114,7 +114,7 @@ TEST(VectorInsertFront, Insert2) {
 
 
 // Вставка элементов в середину
-TEST(VectorInsertMiddle, InsertInMiddle) {
+TEST(Vector, InsertInMiddle) {
     std::vector<int> vec{10, 20, 40, 50};
 
     vec.insert(vec.begin() + 2, 30);
@@ -125,7 +125,7 @@ TEST(VectorInsertMiddle, InsertInMiddle) {
 
 
 // Удаление элементов из конца
-TEST(VectorRemoveBack, PopBack1) {
+TEST(Vector, PopBack1) {
     std::vector<int> vec{1, 2, 3};
 
     vec.pop_back();
@@ -134,7 +134,7 @@ TEST(VectorRemoveBack, PopBack1) {
     EXPECT_EQ(vec.back(), 2);
 }
 
-TEST(VectorRemoveBack, PopBack2) {
+TEST(Vector, PopBack2) {
     std::vector<int> vec{1, 2, 3};
 
     vec.pop_back();
@@ -147,7 +147,7 @@ TEST(VectorRemoveBack, PopBack2) {
 
 
 // Удаление элементов из начала
-TEST(VectorRemoveFront, EraseBegin1) {
+TEST(Vector, EraseBegin1) {
     std::vector<int> vec{1, 2, 3};
 
     vec.erase(vec.begin());
@@ -156,7 +156,7 @@ TEST(VectorRemoveFront, EraseBegin1) {
     EXPECT_EQ(vec, expected);
 }
 
-TEST(VectorRemoveFront, EraseBegin2) {
+TEST(Vector, EraseBegin2) {
     std::vector<int> vec{777};
 
     vec.erase(vec.begin());
@@ -166,7 +166,7 @@ TEST(VectorRemoveFront, EraseBegin2) {
 
 
 // Удаление элементов из середины
-TEST(VectorRemoveMiddle, EraseMiddle1) {
+TEST(Vector, EraseMiddle1) {
     std::vector<int> vec{10, 20, 30, 40, 50};
 
     vec.erase(vec.begin() + 2);
@@ -175,7 +175,7 @@ TEST(VectorRemoveMiddle, EraseMiddle1) {
     EXPECT_EQ(vec, expected);
 }
 
-TEST(VectorRemoveMiddle, EraseMiddle2) {
+TEST(Vector, EraseMiddle2) {
     std::vector<int> vec{1, 2, 3, 4, 5};
 
     vec.erase(vec.begin() + 1, vec.begin() + 3);
@@ -186,7 +186,7 @@ TEST(VectorRemoveMiddle, EraseMiddle2) {
 
 
 //  Получение элементов из контейнера
-TEST(VectorAccess, GetElements1) {
+TEST(Vector, GetElements1) {
     std::vector<int> vec{10, 20, 30};
 
     EXPECT_EQ(vec[0], 10);
@@ -194,28 +194,28 @@ TEST(VectorAccess, GetElements1) {
     EXPECT_EQ(vec[2], 30);
 }
 
-TEST(VectorAccess, GetElements2) {
+TEST(Vector, GetElements2) {
     std::vector<int> vec{10, 20, 30};
 
     EXPECT_EQ(vec.at(0), 10);
     EXPECT_EQ(vec.at(2), 30);
 }
 
-TEST(VectorAccess, GetElements3) {
+TEST(Vector, GetElements3) {
     std::vector<int> vec{10, 20, 30};
 
     EXPECT_THROW(vec.at(5), std::out_of_range);
     EXPECT_THROW(vec.at(vec.size()), std::out_of_range);
 }
 
-TEST(VectorAccess, GetElements4) {
+TEST(Vector, GetElements4) {
     std::vector<int> vec{10, 20, 30};
 
     EXPECT_EQ(vec.front(), 10);
     EXPECT_EQ(vec.back(), 30);
 }
 
-TEST(VectorAccess, GetElements5) {
+TEST(Vector, GetElements5) {
     std::vector<int> vec{1, 2, 3};
 
     int* ptr = vec.data();
@@ -228,13 +228,13 @@ TEST(VectorAccess, GetElements5) {
 
 
 //  Получение размера контейнера
-TEST(VectorSize, EmptyVector) {
+TEST(Vector, GetSizeForEmptyVector) {
     std::vector<int> vec;
     EXPECT_EQ(vec.size(), 0u);
     EXPECT_TRUE(vec.empty());
 }
 
-TEST(VectorSize, VectorSize1) {
+TEST(Vector, GetSizeVectorSize1) {
     std::vector<int> vec;
     EXPECT_EQ(vec.size(), 0u);
 
@@ -248,7 +248,7 @@ TEST(VectorSize, VectorSize1) {
     EXPECT_EQ(vec.size(), 3u);
 }
 
-TEST(VectorSize, VectorSize2) {
+TEST(Vector, GetSizeVectorSize2) {
     std::vector<int> vec{1, 2, 3, 4};
 
     vec.pop_back();
@@ -261,7 +261,7 @@ TEST(VectorSize, VectorSize2) {
     EXPECT_EQ(vec.size(), 1u);
 }
 
-TEST(VectorSize, VectorSize3) {
+TEST(Vector, GetSizeVectorSize3) {
     std::vector<int> vec{1, 2, 3};
 
     vec.clear();
