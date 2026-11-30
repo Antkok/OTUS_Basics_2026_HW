@@ -1,0 +1,3 @@
+D:/OTUS/Basics_2026/OTUS_Basics_2026_HW/HW7/build/_deps/googletest-subbuild/CMakeFiles/googletest-populate.dir
+D:/OTUS/Basics_2026/OTUS_Basics_2026_HW/HW7/build/_deps/googletest-subbuild/CMakeFiles/ALL_BUILD.dir
+D:/OTUS/Basics_2026/OTUS_Basics_2026_HW/HW7/build/_deps/googletest-subbuild/CMakeFiles/ZERO_CHECK.dir

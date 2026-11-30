@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="D:\OTUS\Basics_2026\OTUS_Basics_2026_HW\HW7\build\_deps\googletest-subbuild\CMakeFiles\d38b66d2f9e79ff4607f2cb8ba65dfde\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{828D11BF-C9F4-3F94-9347-083E9971E5CD}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

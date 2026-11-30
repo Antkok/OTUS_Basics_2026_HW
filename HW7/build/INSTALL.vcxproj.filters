@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="D:\OTUS\Basics_2026\OTUS_Basics_2026_HW\HW7\build\CMakeFiles\8c78e0c5a84725348ad46003cce431fc\INSTALL_force.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{5F25449F-419D-353E-955B-12A936316053}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
